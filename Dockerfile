@@ -5,7 +5,7 @@
 # linux/arm64); the platform ARG defaults to amd64 for parity with the
 # existing compose.yml but can be overridden for a native arm64 build.
 ARG BASE_PLATFORM=linux/amd64
-FROM --platform=${BASE_PLATFORM} ghcr.io/dhis2-chap/chapkit-r-tidyverse:latest@sha256:81821c161460cb4fb3b0f4164e9c06e477a5c0d1e5e6d0a27f2bbf8da676828f
+FROM --platform=${BASE_PLATFORM} ghcr.io/dhis2-chap/chapkit-r-tidyverse:latest@sha256:c2126ad1dd29b6451efef8c3d2a7576613df5ef94eb94514876dec883f392ae8
 
 # chapkit-py runs as root; matches chapkit-r / chapkit-r-tidyverse.
 USER root
